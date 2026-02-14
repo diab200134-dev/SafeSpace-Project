@@ -1,0 +1,131 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 12px;
+    border-color: #020024;
+    border: 12px;
+    border-radius: 10px;
+    background: #d9be0d;
+background: linear-gradient(151deg, rgba(217, 190, 13, 1) 0%, rgba(255, 229, 0, 1) 100%);
+    
+    
+}
+#brand {
+    font-size: 24px;
+    border: 0;
+    padding-left: 300px;
+}
+.accounts {
+    display: flex;
+    padding-right: auto;
+    align-items: center;
+    gap: 8px;
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    padding-left: auto;
+    gap: 8px;
+}
+
+.purpose,.title{
+    text-align: center;
+    font-size: 30px;
+    padding: 20px;
+}
+
+.brief{
+    text-align: center;
+    font-size: 20px;
+    padding: 20px;
+}
+
+.functions-prompt{
+    text-align: center;
+    font-size: 20px;
+    padding: 20px;
+}
+
+.functions-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    margin-top: auto;
+}
+
+.tutor,
+.connect,
+.helper {
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.TutorAI {
+    width: 200px;
+    height: 250px;
+}
+
+.ConnectrLogo {
+    width: 200px;
+    height: 250px;
+}
+
+.HelpHive {
+    width: 200px;
+    height: 250px;
+}
+
+.tutor-btn,
+.connect-btn,
+.join-now {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: rgb(8, 16, 253);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.form {
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 50vh;
+    border: 2px solid #d9be0d;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+}
+
+.form input{
+    display: block;
+    border: 1px solid grey;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 10px;
+    width: 350px;
+}
+
+.form button{
+    background-color: blue;
+    color: #d9be0d;
+    border-radius: 5px;
+    padding: 10px;
+    margin: 5px;
+    width: 100px;
+}
